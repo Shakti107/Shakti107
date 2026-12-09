@@ -1,4 +1,21 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Shakti Saravanan - GitHub Banner">
+</p>
+<h2 align="center">Hello, I'm Shakti 👋</h2>
 
+<p align="center">
+  A Computer Science undergraduate passionate about
+  Software Development, Artificial Intelligence,
+  and building real-world solutions.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shakti-saravanan-r-6959b3331/">LinkedIn</a>
+  ·
+  <a href="mailto:shaktisaravanan107@gmail.com">Email</a>
+  ·
+  <a href="https://leetcode.com/u/ShaktiMC/">LeetCode</a>
+</p>
 # Hi, I'm Shakti 👋
 
 ### CSE Undergraduate | Software Developer | AI Enthusiast
