@@ -16,11 +16,6 @@
   ·
   <a href="https://leetcode.com/u/ShaktiMC/">LeetCode</a>
 </p>
-# Hi, I'm Shakti 👋
-
-### CSE Undergraduate | Software Developer | AI Enthusiast
-
-I enjoy building practical software solutions, exploring AI-driven applications, and solving challenging problems through code.
 
 ## About Me
 
