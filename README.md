@@ -72,7 +72,7 @@ A healthcare program-integrity platform combining behavioral, temporal and netwo
 ### [ResQ-X](https://github.com/shrutikaagokul/resq-x)
 An adaptive emergency-response simulation platform that models crisis scenarios, reallocates available resources and replans routes as conditions change.
 
-### SymbioNet AI
+### [SymbioNet AI](https://github.com/shrutikaagokul/symbionet-ai)
 An AI-powered industrial symbiosis platform that connects waste-generating industries with potential resource users through intelligent material matching, explainable recommendations and multi-industry resource optimization.
 
 ### [AI-Powered Smart Parking](https://github.com/Shakti107/AI-Powered-Smart-Parking)
