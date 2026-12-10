@@ -63,9 +63,6 @@ I enjoy turning problem statements into practical solutions, collaborating with 
 
 ## Featured Projects
 
-### [Vigil](https://github.com/Shakti107/Vigil)
-A healthcare-focused solution developed for the Acentra Health BUILD TO CARE 2026 Codeathon. The project features a backend system and fraud detection engine designed to identify suspicious healthcare activity.
-
 ### [Vigil-X](https://github.com/Shakti107/vigil-x)
 A healthcare program-integrity platform combining behavioral, temporal and network intelligence to surface potential fraud, waste and abuse, with evidence-backed alerts and explainable investigation workflows.
 
@@ -119,16 +116,4 @@ A computer-vision-based parking management system exploring camera-based vehicle
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Shakti107&hide_border=true&background=171D1A&ring=88A18F&fire=88A18F&currStreakLabel=E7ECE8&sideLabels=A9B3AC&dates=87958B&currStreakNum=E7ECE8&sideNums=E7ECE8" alt="GitHub contribution streak" />
-</p>
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Shakti107/Shakti107/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
-</p>
-
----
-
-<p align="center">
-  <sub>Always learning. Always building. Always improving.</sub>
 </p>
