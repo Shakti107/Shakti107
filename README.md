@@ -52,8 +52,6 @@ I enjoy turning problem statements into practical solutions, collaborating with 
 **AI, Data & Tools**
 
 <p>
-  <img src="https://img.shields.io/badge/OpenCV-28332D?style=flat-square&logo=opencv&logoColor=88A18F" />
-  <img src="https://img.shields.io/badge/YOLOv8-28332D?style=flat-square&logoColor=88A18F" />
   <img src="https://img.shields.io/badge/MySQL-28332D?style=flat-square&logo=mysql&logoColor=E7ECE8" />
   <img src="https://img.shields.io/badge/Supabase-28332D?style=flat-square&logo=supabase&logoColor=88A18F" />
   <img src="https://img.shields.io/badge/Git-28332D?style=flat-square&logo=git&logoColor=E7ECE8" />
@@ -71,7 +69,7 @@ A healthcare-focused solution developed for the Acentra Health BUILD TO CARE 202
 ### [Vigil-X](https://github.com/Shakti107/vigil-x)
 A healthcare program-integrity platform combining behavioral, temporal and network intelligence to surface potential fraud, waste and abuse, with evidence-backed alerts and explainable investigation workflows.
 
-### ResQ-X
+### [ResQ-X](https://github.com/shrutikaagokul/resq-x)
 An adaptive emergency-response simulation platform that models crisis scenarios, reallocates available resources and replans routes as conditions change.
 
 ### SymbioNet AI
@@ -88,7 +86,7 @@ A computer-vision-based parking management system exploring camera-based vehicle
   <img src="https://img.shields.io/badge/1st%20Place-Acentra%20Health%20BUILD%20TO%20CARE%202026-88A18F?style=flat-square&labelColor=28332D" alt="Acentra Health BUILD TO CARE 2026 winner" />
 </p>
 
-- 🏆 **Winner — Acentra Health BUILD TO CARE 2026 Codeathon:** Secured first place with the team project Vigil after progressing to the finals.
+- 🏆 **Winner — Acentra Health BUILD TO CARE 2026 Hackathon:** Secured first place with the team project Vigil-X after progressing to the finals.
 
 ## Hackathons & Innovation
 
