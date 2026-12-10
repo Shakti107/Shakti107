@@ -87,7 +87,7 @@ A computer-vision-based parking management system exploring camera-based vehicle
 
 ## Hackathons & Innovation
 
-- **RE:IMAGINE Sustainability Innovation Hackathon 2026** — Developing SymbioNet AI, an industrial waste-to-resource optimization platform.
+- **RE:IMAGINE Sustainability Innovation Hackathon 2026** — Selected for the finals with SymbioNet AI, an industrial waste-to-resource optimization platform.
 - **SEED Hackathon — Age of Autonomy 2026** — Exploring agentic systems and autonomous technology.
 - Participated in innovation challenges focused on AI, sustainability and real-world software solutions.
 
